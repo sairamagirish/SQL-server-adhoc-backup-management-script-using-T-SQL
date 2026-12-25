@@ -1,6 +1,9 @@
 # SQL-server-adhoc-backup-management-script-using-T-SQL
 T-SQL automation solution for SQL Server database ADhoc backups. Features dynamic folder creation, instance-based backup organization, backup compression, and automated backup generation for all online databases.
 
+# workflow :
+
+![this is an image ](https://github.com/sairamagirish/SQL-server-adhoc-backup-management-script-using-T-SQL/blob/main/sairamagirish-sql-server-adhoc-backup-management-script-using-t-sql-diagram.png)
 ## Overview
 
 This project provides a reusable T-SQL automation script for performing full backups of all databases hosted on a SQL Server instance.
